@@ -56,8 +56,6 @@ CSV 파일에 저장된 학생 데이터(학번, 이름, 성별, 국어·영어�
 - 이번 과제에서는 비교 횟수만 측정하며 실행시간, 데이터 이동 횟수, 메모리 사용량은 측정하지 않는다.
 
 ## 테스트
-<img width="304" height="743" alt="image" src="https://github.com/user-attachments/assets/d1ae392b-4039-4bdb-8e15-e259e6935d3a" />
-<img width="510" height="276" alt="image" src="https://github.com/user-attachments/assets/cd370419-366e-491c-86d6-07630e419f21" />
 
 ### 테스트 환경
 
@@ -106,17 +104,10 @@ CSV 파일에 저장된 학생 데이터(학번, 이름, 성별, 국어·영어�
 
 ### 검색 결과 (`Liam` 입력)
 
-<!-- 검색 결과(Search Result) 실행 사진 -->
-
-동명이인 5명이 모두 출력되었다.
-
-| 학번 | 국어 | 영어 | 수학 | 총점 |
-|---:|---:|---:|---:|---:|
-| 100001 | 89 | 16 | 66 | 171 |
-| 100743 | 67 | 50 | 8 | 125 |
-| 102534 | 84 | 54 | 78 | 216 |
-| 103283 | 59 | 61 | 90 | 210 |
-| 109860 | 72 | 83 | 62 | 217 |
+<img width="304" height="743" alt="image" src="https://github.com/user-attachments/assets/d1ae392b-4039-4bdb-8e15-e259e6935d3a" />
+<img width="510" height="276" alt="image" src="https://github.com/user-attachments/assets/cd370419-366e-491c-86d6-07630e419f21" />
+<img width="280" height="596" alt="image" src="https://github.com/user-attachments/assets/c05ed595-9a62-45d0-8f8a-10dc422e98d0" />
+<img width="365" height="224" alt="image" src="https://github.com/user-attachments/assets/a4824c6e-624a-4179-9e86-1ae4c5d1dfee" />
 
 ### 검색 횟수 K별 총 비교 횟수
 
