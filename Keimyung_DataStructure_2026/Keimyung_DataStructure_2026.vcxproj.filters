@@ -94,9 +94,6 @@
     <Filter Include="DataStructure\06">
       <UniqueIdentifier>{a42b6d28-92f8-4a3d-80cd-70028e73a81f}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DataStructure\07">
-      <UniqueIdentifier>{ef1a6946-beea-4c45-a633-47057d8e5b6c}</UniqueIdentifier>
-    </Filter>
     <Filter Include="DataStructure\08">
       <UniqueIdentifier>{99ee0340-7d5a-4d73-96d2-6636ccf7a7b4}</UniqueIdentifier>
     </Filter>
@@ -123,6 +120,12 @@
     </Filter>
     <Filter Include="DataStructure\16">
       <UniqueIdentifier>{ca43876c-0b73-40dc-8437-b187b88e84d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DataStructure\06\07">
+      <UniqueIdentifier>{ef1a6946-beea-4c45-a633-47057d8e5b6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DataStructure\17">
+      <UniqueIdentifier>{da1781b5-d8f5-4f35-af5b-48ca529127a7}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
@@ -276,7 +279,7 @@
     <ClCompile Include="CircularLinkedList\CLinkedList.c" />
     <ClCompile Include="CircularLinkedList\main.c" />
     <ClCompile Include="DataStructure2\Assignment07\assignment07.c">
-      <Filter>DataStructure\07</Filter>
+      <Filter>DataStructure\06\07</Filter>
     </ClCompile>
     <ClCompile Include="CircularLinkedList\CLinkedList.c" />
     <ClCompile Include="CircularLinkedList\main.c" />
@@ -326,6 +329,11 @@
     <ClCompile Include="CircularLinkedList\main.c" />
     <ClCompile Include="DataStructure2\Assignment16\assignment16.c">
       <Filter>DataStructure\16</Filter>
+    </ClCompile>
+    <ClCompile Include="CircularLinkedList\CLinkedList.c" />
+    <ClCompile Include="CircularLinkedList\main.c" />
+    <ClCompile Include="DataStructure2\Assignment17\assignment17.c">
+      <Filter>DataStructure\17</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -382,6 +390,7 @@
     <ClInclude Include="Assignment16\calculator.h">
       <Filter>16</Filter>
     </ClInclude>
+    <ClInclude Include="CircularLinkedList\CLinkedList.h" />
     <ClInclude Include="CircularLinkedList\CLinkedList.h" />
     <ClInclude Include="CircularLinkedList\CLinkedList.h" />
     <ClInclude Include="CircularLinkedList\CLinkedList.h" />
