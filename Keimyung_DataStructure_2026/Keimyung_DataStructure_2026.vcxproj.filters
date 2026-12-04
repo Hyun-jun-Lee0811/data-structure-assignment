@@ -127,6 +127,9 @@
     <Filter Include="DataStructure\17">
       <UniqueIdentifier>{da1781b5-d8f5-4f35-af5b-48ca529127a7}</UniqueIdentifier>
     </Filter>
+    <Filter Include="DataStructure\18">
+      <UniqueIdentifier>{11afc4bc-b405-426a-97de-453c136d9113}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Assignment01.c">
@@ -335,6 +338,11 @@
     <ClCompile Include="DataStructure2\Assignment17\assignment17.c">
       <Filter>DataStructure\17</Filter>
     </ClCompile>
+    <ClCompile Include="CircularLinkedList\CLinkedList.c" />
+    <ClCompile Include="CircularLinkedList\main.c" />
+    <ClCompile Include="DataStructure2\Assignment18\assignment18.c">
+      <Filter>DataStructure\18</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Assignment03\my_fraction.h">
@@ -390,6 +398,7 @@
     <ClInclude Include="Assignment16\calculator.h">
       <Filter>16</Filter>
     </ClInclude>
+    <ClInclude Include="CircularLinkedList\CLinkedList.h" />
     <ClInclude Include="CircularLinkedList\CLinkedList.h" />
     <ClInclude Include="CircularLinkedList\CLinkedList.h" />
     <ClInclude Include="CircularLinkedList\CLinkedList.h" />
